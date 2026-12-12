@@ -1,27 +1,32 @@
 [
   {
     "symbol": "MCDONUSDT",
-    "macd": 0.3041865,
-    "price": 290.08
+    "macd": 0.40469932,
+    "price": 291.34
   },
   {
     "symbol": "CSCOONUSDT",
-    "macd": 0.53835488,
-    "price": 121.02
+    "macd": 0.59020673,
+    "price": 121.67
   },
   {
     "symbol": "WODUSDT",
-    "macd": 0.00031365,
-    "price": 0.01406
+    "macd": 0.00030887,
+    "price": 0.014
+  },
+  {
+    "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+    "macd": 2.855e-05,
+    "price": 0.48603
   },
   {
     "symbol": "BTTUSDT",
     "macd": 0.0,
-    "price": 3.677e-07
+    "price": 3.664e-07
   },
   {
     "symbol": "GEONUSDT",
-    "macd": 0.02163701,
-    "price": 347.38
+    "macd": 0.11576806,
+    "price": 348.56
   }
 ]
