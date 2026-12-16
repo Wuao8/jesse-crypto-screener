@@ -1,7 +1,12 @@
 [
   {
     "symbol": "MYSTUSDT",
-    "macd": 0.00026985,
-    "price": 0.12813
+    "macd": 0.00036797,
+    "price": 0.12936
+  },
+  {
+    "symbol": "NATIXUSDT",
+    "macd": 4.47e-06,
+    "price": 0.00022967
   }
 ]
