@@ -1,17 +1,27 @@
 [
   {
     "symbol": "MYSTUSDT",
-    "macd": 0.00178871,
-    "price": 0.14717
+    "macd": 0.003365,
+    "price": 0.16693
+  },
+  {
+    "symbol": "LISTAUSDT",
+    "macd": 0.00260713,
+    "price": 0.12174
+  },
+  {
+    "symbol": "CKUSDTUSDT",
+    "macd": 0.01954125,
+    "price": 1.2841
   },
   {
     "symbol": "NATIXUSDT",
-    "macd": 6.41e-06,
-    "price": 0.00025409
+    "macd": 5.62e-06,
+    "price": 0.00024407
   },
   {
     "symbol": "OVRUSDT",
-    "macd": 0.00148896,
-    "price": 0.08561
+    "macd": 0.00126958,
+    "price": 0.08286
   }
 ]
