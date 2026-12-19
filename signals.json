@@ -1,27 +1,32 @@
 [
   {
+    "symbol": "TSLAONUSDT",
+    "macd": 1.28334453,
+    "price": 394.43
+  },
+  {
+    "symbol": "PEPEUSDT",
+    "macd": 2e-08,
+    "price": 4.167e-06
+  },
+  {
     "symbol": "MYSTUSDT",
-    "macd": 0.003365,
-    "price": 0.16693
+    "macd": 0.00416751,
+    "price": 0.17699
   },
   {
     "symbol": "LISTAUSDT",
-    "macd": 0.00260713,
-    "price": 0.12174
+    "macd": 0.0017073,
+    "price": 0.11046
   },
   {
-    "symbol": "CKUSDTUSDT",
-    "macd": 0.01954125,
-    "price": 1.2841
+    "symbol": "IMOUSDT",
+    "macd": 0.00128617,
+    "price": 0.6324
   },
   {
     "symbol": "NATIXUSDT",
-    "macd": 5.62e-06,
-    "price": 0.00024407
-  },
-  {
-    "symbol": "OVRUSDT",
-    "macd": 0.00126958,
-    "price": 0.08286
+    "macd": 5.94e-06,
+    "price": 0.0002481
   }
 ]
