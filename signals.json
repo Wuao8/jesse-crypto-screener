@@ -1,52 +1,57 @@
 [
   {
     "symbol": "CPNGONUSDT",
-    "macd": 0.12765227,
-    "price": 18.53
+    "macd": 0.12286595,
+    "price": 18.47
   },
   {
     "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
-    "macd": 0.00187664,
-    "price": 0.51118
+    "macd": 0.00029556,
+    "price": 0.49136
   },
   {
     "symbol": "SCARCITYUSDT",
-    "macd": 0.00017548,
-    "price": 0.01517
+    "macd": 0.00016295,
+    "price": 0.015013
   },
   {
     "symbol": "GODEUSDT",
-    "macd": 7.4e-06,
-    "price": 0.00025796
+    "macd": 2.92e-06,
+    "price": 0.00020182
   },
   {
     "symbol": "STRKUSDT",
-    "macd": 0.00028924,
-    "price": 0.0485
+    "macd": 0.00023819,
+    "price": 0.04786
   },
   {
     "symbol": "LIGHTUSDT",
-    "macd": 0.00306269,
-    "price": 0.2729
+    "macd": 0.00152309,
+    "price": 0.2536
   },
   {
     "symbol": "TRUSTUSDT",
-    "macd": 0.00146734,
-    "price": 0.09165
+    "macd": 0.00093207,
+    "price": 0.08494
+  },
+  {
+    "symbol": "POWERUSDT",
+    "macd": 0.00093741,
+    "price": 0.14935
   },
   {
     "symbol": "NATIXUSDT",
-    "macd": 2.34e-06,
-    "price": 0.00017532
+    "macd": 4.71e-06,
+    "price": 0.00020495
   },
   {
     "symbol": "QONEUSDT",
-    "macd": 2.457e-05,
-    "price": 0.008906
+    "macd": 1.571e-05,
+    "price": 0.008795
   },
   {
     "symbol": "MCDXUSDT",
-    "macd": 0.67517121,
-    "price": 282.99
+    "macd": 0.81636779,
+    "price": 284.76
   }
 ]
