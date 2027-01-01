@@ -1,17 +1,12 @@
 [
   {
     "symbol": "AVGOONUSDT",
-    "macd": 0.23078129,
-    "price": 391.33
-  },
-  {
-    "symbol": "POWERUSDT",
-    "macd": 0.00072918,
-    "price": 0.11406
+    "macd": 0.20605194,
+    "price": 391.02
   },
   {
     "symbol": "PUMPUSDT",
-    "macd": 1.011e-05,
-    "price": 0.003587
+    "macd": 3.708e-05,
+    "price": 0.003925
   }
 ]
